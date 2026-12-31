@@ -102,7 +102,7 @@ REACT_APP_GET_URLS_ENDPOINT=https://api.example.com/urls
 REACT_APP_DELETE_ENDPOINT=https://api.example.com/delete
 REACT_APP_COGNITO_AUTHORITY=https://cognito-idp.<region>.amazonaws.com/<user-pool-id>
 REACT_APP_COGNITO_CLIENT_ID=<your-client-id>
-REACT_APP_REDIRECT_URI=https://shortener.hackack.tech
+REACT_APP_REDIRECT_URI=https://shortner.arun.isroot.in
 ```
 
 Important:
@@ -150,4 +150,4 @@ This generates a static build output that can be deployed to a hosting service s
 
 ## Access URL
 
-[Hackack URL Shortener](https://shortener.hackack.tech)
+[Hackack URL Shortener](https://shortner.arun.isroot.in)
